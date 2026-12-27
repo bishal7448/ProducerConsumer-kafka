@@ -9,7 +9,7 @@ const COURSES = [
     level: 'Intermediate',
     rating: 4.9,
     price: 99,
-    image: '/course_fullstack.jpg',
+    image: import.meta.env.BASE_URL + 'course_fullstack.jpg',
     description: 'Master modern frontend & backend architectures using React, Node.js, REST APIs, and production deployment workflows.',
     topics: ['React 19', 'Vite', 'REST APIs', 'UI/UX Design']
   },
@@ -20,7 +20,7 @@ const COURSES = [
     level: 'Advanced',
     rating: 4.95,
     price: 149,
-    image: '/course_java_kafka.jpg',
+    image: import.meta.env.BASE_URL + 'course_java_kafka.jpg',
     description: 'Build enterprise-grade event producers, consumer groups, microservices, and asynchronous event pipelines.',
     topics: ['Java 21', 'Spring Boot', 'Kafka Producer', 'Event Sourcing']
   },
@@ -31,7 +31,7 @@ const COURSES = [
     level: 'All Levels',
     rating: 4.88,
     price: 79,
-    image: '/course_uiux_design.jpg',
+    image: import.meta.env.BASE_URL + 'course_uiux_design.jpg',
     description: 'Learn modern visual design systems, micro-interactions, responsive layouts, and user accessibility standards.',
     topics: ['CSS Architecture', 'Figma Wireframes', 'Animations', 'Design Systems']
   }

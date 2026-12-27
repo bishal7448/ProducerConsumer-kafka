@@ -71,6 +71,21 @@ function LandingPage() {
             ...prev
         ]);
 
+        // The hosted demo has no backend, so it simulates the producer's reply.
+        if (import.meta.env.VITE_DEMO_MODE === 'true') {
+            setTimeout(() => {
+                setEventLogs((prev) =>
+                    prev.map((log) =>
+                        log.id === logId
+                            ? { ...log, status: 'SUCCESS', message: 'Demo mode - simulated, no Kafka broker connected' }
+                            : log
+                    )
+                );
+                addToast('info', 'Demo event', `'${displayEventName}' was simulated. Run the backend locally to publish to Kafka.`);
+            }, 400);
+            return;
+        }
+
         fetch('http://localhost:8080/producer/event', {
             method: 'POST',
             headers: {

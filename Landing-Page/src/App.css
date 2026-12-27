@@ -985,3 +985,16 @@
   color: var(--text-muted);
 }
 
+
+/* Keep the hero and header inside narrow phone screens */
+@media (max-width: 600px) {
+  .hero-content,
+  .header-actions {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .hero-title {
+    font-size: 2.1rem;
+    overflow-wrap: anywhere;
+  }
+}

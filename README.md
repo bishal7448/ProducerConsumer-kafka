@@ -8,6 +8,10 @@
 [![Prometheus](https://img.shields.io/badge/Prometheus-Metrics-E6522C.svg?style=flat-square&logo=prometheus)](https://prometheus.io/)
 [![Gradle](https://img.shields.io/badge/Gradle-Build-02303A.svg?style=flat-square&logo=gradle)](https://gradle.org/)
 
+**Live demo:** [bishal7448.github.io/ProducerConsumer-kafka/](https://bishal7448.github.io/ProducerConsumer-kafka/)
+
+The hosted demo runs in simulation mode, so events are not sent to a real broker. Run the project locally to publish to Kafka.
+
 A full-stack event-driven microservices ecosystem featuring a **React 19 + Vite** frontend interactive platform, a **Spring Boot REST Producer API**, native JSON serialization with **Apache Kafka**, and decoupled consumer microservices (**Order**, **Payment**, **Notification**, and **Analytics** with real-time **Prometheus telemetry metrics**).
 
 ---
@@ -254,4 +258,4 @@ curl -X POST http://localhost:8080/producer/event \
 
 ## 📄 License
 
-This project is open-source and available under the [MIT License](LICENSE).
+This project is open-source and available under the MIT License.
