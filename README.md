@@ -1,14 +1,14 @@
 # Event-Driven Microservices Platform with Spring Boot, Apache Kafka & React 19
 
-[![Java Version](https://img.shields.io/badge/Java-21-orange.svg?style=flat-square&logo=openjdk)](https://www.oracle.com/java/)
-[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.2.11-brightgreen.svg?style=flat-square&logo=springboot)](https://spring.io/projects/spring-boot)
-[![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-Producer%2FConsumer-black.svg?style=flat-square&logo=apachekafka)](https://kafka.apache.org/)
-[![React](https://img.shields.io/badge/React-19.2-blue.svg?style=flat-square&logo=react)](https://react.dev/)
-[![Vite](https://img.shields.io/badge/Vite-8.3-646CFF.svg?style=flat-square&logo=vite)](https://vitejs.dev/)
-[![Prometheus](https://img.shields.io/badge/Prometheus-Metrics-E6522C.svg?style=flat-square&logo=prometheus)](https://prometheus.io/)
-[![Gradle](https://img.shields.io/badge/Gradle-Build-02303A.svg?style=flat-square&logo=gradle)](https://gradle.org/)
+[![Java Version](.github/badges/java-21.svg)](https://www.oracle.com/java/)
+[![Spring Boot](.github/badges/spring-boot-3-2-11.svg)](https://spring.io/projects/spring-boot)
+[![Apache Kafka](.github/badges/apache-kafka-producer-consumer.svg)](https://kafka.apache.org/)
+[![React](.github/badges/react-19-2.svg)](https://react.dev/)
+[![Vite](.github/badges/vite-8-3.svg)](https://vitejs.dev/)
+[![Prometheus](.github/badges/prometheus-metrics.svg)](https://prometheus.io/)
+[![Gradle](.github/badges/gradle-build.svg)](https://gradle.org/)
 
-**Live demo:** [bishal7448.github.io/ProducerConsumer-kafka/](https://bishal7448.github.io/ProducerConsumer-kafka/)
+**Live demo:** [bishal7448.github.io/ProducerConsumer-kafka](https://bishal7448.github.io/ProducerConsumer-kafka)
 
 The hosted demo runs in simulation mode, so events are not sent to a real broker. Run the project locally to publish to Kafka.
 
