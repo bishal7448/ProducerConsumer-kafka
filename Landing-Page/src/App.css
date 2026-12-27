@@ -986,15 +986,20 @@
 }
 
 
-/* Keep the hero and header inside narrow phone screens */
+/* Keep everything inside narrow phone screens */
 @media (max-width: 600px) {
-  .hero-content,
-  .header-actions {
-    min-width: 0;
-    max-width: 100%;
+  code {
+    overflow-wrap: anywhere;
   }
   .hero-title {
     font-size: 2.1rem;
-    overflow-wrap: anywhere;
+  }
+  .stack-items {
+    flex-wrap: wrap;
+    min-width: 0;
+  }
+  .toast-container {
+    left: 16px;
+    right: 16px;
   }
 }
